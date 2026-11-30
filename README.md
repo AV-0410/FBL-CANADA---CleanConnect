@@ -19,7 +19,7 @@ React · JavaScript · Firebase
 
 ## Run locally
 
-The React app is in the [1mcleanconnect[0m subfolder:
+The React app is in the `cleanconnect` subfolder:
 
 ```bash
 cd cleanconnect
