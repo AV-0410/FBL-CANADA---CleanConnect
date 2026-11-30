@@ -29,6 +29,7 @@ npm start
 
 The app opens at [http://localhost:3000](http://localhost:3000). Firebase configuration may be required for account and database features; do not commit private credentials.
 
-## Screenshots
+## Screenshot
 
-No app screenshots are currently included in this repository. Add a few screenshots here when available so visitors can see the interface.
+This local build opens to the login screen. The main app requires Firebase authentication.
+<img width="1440" height="722" alt="clipboard" src="https://github.com/user-attachments/assets/87b38a5c-e770-4a5d-829e-9d802ad180c8" />
