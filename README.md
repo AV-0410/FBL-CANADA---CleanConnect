@@ -31,5 +31,5 @@ The app opens at [http://localhost:3000](http://localhost:3000). Firebase config
 
 ## Screenshot
 
-This local build opens to the login screen. The main app requires Firebase authentication.
-<img width="1440" height="722" alt="clipboard" src="https://github.com/user-attachments/assets/87b38a5c-e770-4a5d-829e-9d802ad180c8" />
+Dashboard view with local demo activity; the sample counts and event are illustrative, not live account data.
+<img width="1440" height="722" alt="clipboard" src="https://github.com/user-attachments/assets/dababfcb-81dc-4a10-9668-b0cef0465907" />
